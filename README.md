@@ -29,7 +29,7 @@ src/
     InfoRow/              # Переиспользуемый компонент строки информации
   styles/
     rc-slider-overrides.scss # Переопределение стилей слайдера
-  assets/                 # Иконки и изображения
+  assets/
   App.jsx
   main.jsx
 ```
