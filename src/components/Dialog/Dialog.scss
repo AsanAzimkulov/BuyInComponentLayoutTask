@@ -1,0 +1,43 @@
+.dialog {
+  &__overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+  }
+
+  &__container {
+    position: relative;
+    box-shadow: 0 0 50px 0 rgba(0, 0, 0, 0.5);
+    background: #1d1e22;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+
+    &::before {
+      content: '';
+      position: absolute;
+      top: -36%;
+      left: -10%;
+      width: 120%;
+      height: 40%;
+      background: radial-gradient(circle, rgba(24, 167, 72, 01) 0%, rgba(24, 167, 72, 0.4) 50%, rgba(24, 167, 72, 0) 100%);
+      filter: blur(40px);
+      pointer-events: none;
+    }
+  }
+
+  &__content {
+    padding: 0;
+  }
+}
+
